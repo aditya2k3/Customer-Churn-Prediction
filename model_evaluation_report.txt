@@ -1,0 +1,32 @@
+MODEL EVALUATION REPORT
+==================================================
+
+MODEL: LightGBM
+------------------------------
+Accuracy:           0.7050
+Precision:          0.2500
+Recall:             0.0566
+F1-Score:           0.0923
+ROC-AUC:            0.4577
+Average Precision:  0.2831
+Specificity:        0.9388
+Sensitivity:        0.0566
+
+Confusion Matrix:
+                Predicted
+                Churn   No Churn
+Actual Churn          3       50
+Actual No Churn       9      138
+
+Classification Report:
+Class 0:
+  Precision: 0.7340
+  Recall:    0.9388
+  F1-Score:  0.8239
+Class 1:
+  Precision: 0.2500
+  Recall:    0.0566
+  F1-Score:  0.0923
+
+==================================================
+
