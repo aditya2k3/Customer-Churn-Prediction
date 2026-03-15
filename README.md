@@ -341,10 +341,4 @@ The project is cloud-ready and can be deployed on:
 - Data quality issues
 - Business metric anomalies
 
----
 
-**Project Team**: Data Science Team  
-**Last Updated**: March 2026  
-**Version**: 1.0
-
-For detailed project documentation, please refer to `Customer_Churn_Prediction_Project.md`.
